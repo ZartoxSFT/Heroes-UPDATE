@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.10-2355",
+ "published": "2026-12-10 23:56:01",
+ "notes": "Nouveau launcher : mises \u00e0 jour par le serveur Heroes Online, avec cl\u00e9 Patreon pour les prochaines versions.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "40c95a8d17ec045ce4ab810cd8425a14eb414f0e270363a8e3473cc5f2544d0c",
+   "size": 11119024,
+   "jar_sha256": "666d714c41328a6df8623d074b4df46a71e1a6884d88d13a2a9b443c37debfaf"
+  }
+ }
+}
